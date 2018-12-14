@@ -1,13 +1,15 @@
-### Como nasceu esse projeto?
+## Como nasceu esse projeto?
 
 Esse repositório mantém os artefatos gerados a partir do planejamento, desenvolvimento e implantação de um sistema gerencial, para uma vídeo locadora, requisito obrigatório para a disciplina de Engenharia de Software no Mestrado Profissional da UFPE.
 
-### Objetivo
+## Objetivo
 
-### Metodologia de Gerência de Projeto
+## Metodologia de Gerência de Projeto
 
-### Arquitetura
+## Arquitetura
 
-### Equipe 
+## Equipe 
 
-### Informações Extras
+## Informações Extras
+### Lições Aprendidas
+### Ferramentas e Tecnologias Utilizadas
