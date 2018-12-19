@@ -9,6 +9,12 @@ Esse repositório mantém os artefatos gerados a partir do planejamento, desenvo
 ## Arquitetura
 
 ## Equipe 
+Para o desenvolvimento desse projeto, formamos uma equipe de 5 pessoas com as seguintes atribuições:
+* Designer- Responsável pelo desenho das interfaces, primando pela usabilidade;
+* Arquiteto - Analisa as necessidades do projeto e define os elementos técnicos a serem utilizados na concepção do software;
+* Programador - Responsável técnico pela codificação do sistema;
+* Tester - Faz a validação submissões do sistema, se as funcionalidades incrementadas estão de acordo com o especificado;
+* Gerente - Coordena a distribuição de tarefas e o cronograma do projeto
 
 ## Informações Extras
 ### Lições Aprendidas
