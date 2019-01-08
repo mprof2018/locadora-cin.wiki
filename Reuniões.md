@@ -23,3 +23,4 @@ Na reunião definimos alguns pontos:
 * A cobrança da locação será feita sempre no ato da devolução;
 * A __Sprint 2__ será finalizada no dia 14 de Janeiro, na reunião presencial;
 
+Reunião documentada pelo membro ***Clayton***
