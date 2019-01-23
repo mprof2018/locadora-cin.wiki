@@ -1,1 +1,1 @@
-# 1
+Para a execução do projeto, o time deverá especificar e documentar explicita e claramente qual o processo de desenvolvimento utilizado no projeto, selecionando as melhoras práticas e atividades dos modelos de processo apresentados em sala. É permtido utilizatr atividades e/ou boas práticas de outros modelos não discutidos, desde que claramente documentados.
