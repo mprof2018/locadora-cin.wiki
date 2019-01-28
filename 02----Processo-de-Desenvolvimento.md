@@ -14,10 +14,11 @@ Os testes adotados nesse projeto foram:
     2. _Acquire the test set_ - Projetar o conjunto de testes e implementar planos e projetos refinados
     3. _Measure the test unit_ - Mensurar os testes unitários, executando os procedimentos de testes, checando a 
     terminação e avaliando o esforço de teste da unidade.
-    Abaixo segue a imagem com o fluxo de dados dos testes unitários:
+    Veja o fluxo de dados dos testes unitários na __figura 1__ :
 
          ![fonte: IEEE Standard for Software Unit Testing](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/dataflows-unit-test.png)
-         _**fonte: IEEE Standard for Software Unit Testing**_
+
+    _**Figura 1: Major Dataflows of the Software Unit Testing Phases**_
 * **Teste de Comportamento**
 * **Teste de Integração Continua**
 
