@@ -1,1 +1,7 @@
-Para a execução do projeto, o time deverá especificar e documentar explicita e claramente qual o processo de desenvolvimento utilizado no projeto, selecionando as melhoras práticas e atividades dos modelos de processo apresentados em sala. É permtido utilizatr atividades e/ou boas práticas de outros modelos não discutidos, desde que claramente documentados.
+Um processo pode ser visto como o conjunto de atividades, ações e tarefas realizadas para a criação de algum produto (PRESSMAN, 2011)
+
+
+
+
+### Referências
+PRESSMAN, Roger S. Engenharia de Software: uma abordagem profissional. 7. ed. São Paulo: Pearson Makron Books, 2011.
