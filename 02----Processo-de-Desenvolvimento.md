@@ -9,9 +9,13 @@ Além das técnicas ágeis o nosso projeto incorporou no nosso escopo a adoção
 Os testes adotados nesse projeto foram:
 
 * **Teste Unitário** - Para o desenvolvimento dos testes unitários a equipe utilizou-se das recomendações da __ANSI/IEEE Std 1008-1987__ que define que o processo de teste de unidade é composto por 3 fases que são:
- 1. _Perform the test planning_ - Realizar o plano de testes determinando uma plano de abordagem geral, as caracteristicas e refinar o plano geral.
- 2. _Acquire the test set_
- 3. _Measure the test unit_
+ 1. _Perform the test planning_ - Realizar o plano de testes determinando uma plano de abordagem geral, as características e refinar o plano geral.
+ 2. _Acquire the test set_ - Projetar o conjunto de testes e implementar planos e projetos refinados
+ 3. _Measure the test unit_ - Mensurar os testes unitários, executando os procedimentos de testes, checando a terminação e avaliando o esforço de teste da unidade.
+
+Abaixo segue a imagem com o fluxo de dados dos testes unitários:
+
+
 
 * **Teste de Comportamento**
 * **Teste de Integração Continua**
