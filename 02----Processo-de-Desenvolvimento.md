@@ -4,6 +4,10 @@ Dentro desse contexto, podemos elencar as abordagens adotadas na concepção des
 
 Para gerenciar o projeto adotamos abordagem ágil, primando pela documentação sucinta, direcionando esforços para a concepção do produto e para entregas incrementais, as metodologia adotadas foram __Scrum__ e __Kaban__ para gerenciar o projeto, e dentro de uma perspectiva mais técnica, no que diz respeito ao desenvolvimento, utilizamos o **XP**.
 
+Além das técnicas ágeis o nosso projeto incorporou no nosso escopo a adoção de testes automatizados, cujo objetivo é guiar o desenvolvimento e garantir que mudanças de implementação não sejam acopladas a nenhuma __release__, quando estas tenham algum impacto negativo em funcionalidades já entregues ou até mesmo nas novas. Os testes adotados nesse projeto foram:
+* **Teste Unitário**
+* **Teste de Comportamento**
+* **Teste de Integração Continua**
 
 
 ### Referências
