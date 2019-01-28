@@ -8,7 +8,8 @@ Além das técnicas ágeis o nosso projeto incorporou no nosso escopo a adoção
 
 Os testes adotados nesse projeto foram:
 
-* **Teste Unitário**
+* **Teste Unitário** - Para o desenvolvimento dos testes unitários a equipe utilizou-se das recomendações da __ANSI/IEEE Std 1008-1987__
+
 * **Teste de Comportamento**
 * **Teste de Integração Continua**
 
