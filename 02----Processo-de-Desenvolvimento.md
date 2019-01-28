@@ -8,7 +8,10 @@ Além das técnicas ágeis o nosso projeto incorporou no nosso escopo a adoção
 
 Os testes adotados nesse projeto foram:
 
-* **Teste Unitário** - Para o desenvolvimento dos testes unitários a equipe utilizou-se das recomendações da __ANSI/IEEE Std 1008-1987__
+* **Teste Unitário** - Para o desenvolvimento dos testes unitários a equipe utilizou-se das recomendações da __ANSI/IEEE Std 1008-1987__ que define que o processo de teste de unidade é composto por 3 fases que são particionadas em um total de 8 atividades básicas:
+ 1. _Perform the test planning_
+ 2. _Acquire the test set_
+ 3. _Measure the test unit_
 
 * **Teste de Comportamento**
 * **Teste de Integração Continua**
