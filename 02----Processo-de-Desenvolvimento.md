@@ -15,7 +15,7 @@ Os testes adotados nesse projeto foram:
 
 Abaixo segue a imagem com o fluxo de dados dos testes unitários:
 
-![fonte: IEEE Standard for Software Unit Testing](locadora-cin/diagramas/dataflows unit test.png)
+![fonte: IEEE Standard for Software Unit Testing](https://github.com/mprof2018/locadora-cin/diagramas/dataflows unit test.png)
 
 * **Teste de Comportamento**
 * **Teste de Integração Continua**
