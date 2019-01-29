@@ -5,8 +5,7 @@ Dentro desse contexto, podemos elencar as abordagens adotadas na concepção des
 Para gerenciar o projeto adotamos abordagem ágil, primando pela documentação sucinta, direcionando esforços para a concepção do produto e para entregas incrementais, as metodologias adotadas foram __Scrum__ e __Kanban__ para gerenciar o projeto, e dentro de uma perspectiva mais técnica, no que diz respeito ao desenvolvimento, utilizamos o **XP**.
 
 * Adotamos o _**Scrum**_ no gerenciamento da equipe e na organização das atividades e entregas, definimos o _**Product Backlog**_, lista de atividades a serem realizadas, e dividimos os ciclos de entrega em _**Sprints**_ de 2 semanas, onde em cada _**Sprint**_ haveria uma entrega com valor real ao cliente.
-
-* 
+* Utilizamos o quadro **_Kanban_** como forma de organizar em qual fase estaria cada atividade a ser executada dentro de uma _**Sprint**_, as fases são: _**To Do, In Progress, Done**_ e _**Closed**_.
 
 Além das técnicas ágeis o nosso projeto incorporou no nosso escopo a adoção de testes automatizados, cujo objetivo é guiar o desenvolvimento e garantir que mudanças de implementação não sejam acopladas a nenhuma __release__, quando estas tenham algum impacto negativo em funcionalidades já entregues ou até mesmo nas novas. 
 
