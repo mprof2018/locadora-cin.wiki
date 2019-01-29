@@ -16,7 +16,8 @@ Os testes adotados nesse projeto foram:
     terminação e avaliando o esforço de teste da unidade.
     Veja o fluxo de dados dos testes unitários na __figura 1__.
 
-         ![fonte: IEEE Standard for Software Unit Testing](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/dataflows-unit-test.png)[Fonte: IEEE Std 1008-1987]
+         ![fonte: IEEE Standard for Software Unit Testing](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/dataflows-unit-test.png)
+[Fonte: IEEE Std 1008-1987]
 
 **Figura 1: _Major Dataflows of the Software Unit Testing Phase_**
 
