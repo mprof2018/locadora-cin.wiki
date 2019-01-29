@@ -37,4 +37,5 @@ _**Figura 2: Melhores Práticas BDD**_
 PRESSMAN, Roger S. Engenharia de Software: uma abordagem profissional. 7. ed. São Paulo: Pearson Makron Books, 2011.
 
 WELLS, Don. Acceptance Tests. 2009. disponível http://www.extremeprogramming.org/rules/functionaltests.html. Acesso em 29 de janeiro de 2019. 
+
 GHAHRAI, Amir. BDD Guidelines and Best Practices. 2018. disponível https://www.testingexcellence.com/bdd-guidelines-best-practices/. Acesso em 29 de janeiro de 2019. 
