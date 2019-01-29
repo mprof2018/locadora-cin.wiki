@@ -33,7 +33,7 @@ Neste projeto adotamos os testes de aceitação para guiar algumas funcionalidad
 
     _**Figura 2: Melhores Práticas BDD**_
 
-* **Teste de Integração Continua**
+* **Teste de Integração Continua** - Integração continua é uma prática de desenvolvimento de software onde os membros de um time integram seu trabalho frequentemente, cada integração é feita por um _build_ automatizado para detectar erros de integração o mais rápido possível. (FOWLER, 2006)
 
 
 ### Referências
@@ -43,4 +43,4 @@ WELLS, Don. Acceptance Tests. 2009. disponível http://www.extremeprogramming.or
 
 GHAHRAI, Amir. BDD Guidelines and Best Practices. 2018. disponível https://www.testingexcellence.com/bdd-guidelines-best-practices/. Acesso em 29 de janeiro de 2019. 
 
-https://martinfowler.com/articles/continuousIntegration.html
+FOWLER, Martin. Continuous Integration. 2006. disponível  https://martinfowler.com/articles/continuousIntegration.html. Acesso em 29 de janeiro de 2019.
