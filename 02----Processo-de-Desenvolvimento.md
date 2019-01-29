@@ -25,9 +25,10 @@ Neste projeto adotamos os testes de aceitação para guiar algumas funcionalidad
 
     Para a concepção dos testes de comportamento a equipe adotou a ferramenta __behave__ que consiste na criação de cenários adotando o estilo de representação __Given-When-Then__, como pode ser visto na __figura 2__.
 
-![Estilo BDD](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/bdd-best-practices.png)[Fonte: GHAHRAI, 2018]
+![Estilo BDD](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/bdd-best-practices.png)
+[Fonte: GHAHRAI, 2018]
 
-    __**Figura 1: Melhores Práticas BDD**__
+_**Figura 2: Melhores Práticas BDD**_
 
 * **Teste de Integração Continua**
 
