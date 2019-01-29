@@ -21,7 +21,9 @@ Os testes adotados nesse projeto foram:
     _**Figura 1: Major Dataflows of the Software Unit Testing Phases**_
 
 * **Teste de aceitação** - Testes de aceitação são criados a partir de _user stories_ selecionadas durante a reunião do plano da iteração, o cliente especifica cenários para testar quando uma _user storie_ é corretamente implementada (WELLS, 2009).
-Neste projeto adotamos os testes de aceitação para guiar algumas funcionalidades do desenvolvimento, essa metodologia de desenvolvimento guiado por comportamento também chamada de BDD foi uma das exigências do projeto.
+Neste projeto adotamos os testes de aceitação para guiar algumas funcionalidades do desenvolvimento, essa metodologia de desenvolvimento guiado por comportamento também chamada de BDD ( Behavior-Driven-Development) foi uma das exigências do projeto.
+
+    Para a concepção dos testes de comportamento a equipe adotou a ferramenta __behave__ que consiste na criação de cenários adotando o estilo de representação __Given-When-Then__, como pode ser visto na __figura 2__.
 
 * **Teste de Integração Continua**
 
