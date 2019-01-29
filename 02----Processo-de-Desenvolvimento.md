@@ -27,7 +27,7 @@ Neste projeto adotamos os testes de aceitação para guiar algumas funcionalidad
 
 ![Estilo BDD](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/bdd-best-practices.png)[Fonte: GHAHRAI, 2018]
 
-    _**Figura 1: Melhores Práticas BDD**_
+    __**Figura 1: Melhores Práticas BDD**__
 
 * **Teste de Integração Continua**
 
