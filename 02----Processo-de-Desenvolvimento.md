@@ -19,7 +19,7 @@ Os testes adotados nesse projeto foram:
          ![fonte: IEEE Standard for Software Unit Testing](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/dataflows-unit-test.png)
 
     _**Figura 1: Major Dataflows of the Software Unit Testing Phases**_
-* **Teste de comportamento**
+* **BDD** - 
 * **Teste de Integração Continua**
 
 
