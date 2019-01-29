@@ -9,9 +9,9 @@ Além das técnicas ágeis o nosso projeto incorporou no nosso escopo a adoção
 Os testes adotados nesse projeto foram:
 
 * **Teste Unitário** - Para o desenvolvimento dos testes unitários a equipe utilizou-se das recomendações da __ANSI/IEEE Std 1008-1987__ que define que o processo de teste de unidade é composto por 3 fases que são:
-    1. _Perform the test planning_ - Realizar o plano de testes determinando uma plano de abordagem geral, as 
-    características e refinar o plano geral.
-    2. _Acquire the test set_ - Projetar o conjunto de testes e implementar planos e projetos refinados
+    1. _Perform the test planning_ - Realizar o plano de testes determinando um plano de abordagem geral, as 
+    características e um refinamento do plano geral.
+    2. _Acquire the test set_ - Projetar o conjunto de testes e implementar planos e projetos refinados.
     3. _Measure the test unit_ - Mensurar os testes unitários, executando os procedimentos de testes, checando a 
     terminação e avaliando o esforço de teste da unidade.
     Veja o fluxo de dados dos testes unitários na __figura 1__.
@@ -19,10 +19,12 @@ Os testes adotados nesse projeto foram:
          ![fonte: IEEE Standard for Software Unit Testing](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/dataflows-unit-test.png)
 
     _**Figura 1: Major Dataflows of the Software Unit Testing Phases**_
-* **Teste de aceitação** - (WELLS, 2009)
+* **Teste de aceitação** - Testes de aceitação são criados a partir de _user stories_ selecionadas durante a reunião do plano da iteração, o cliente especifica cenários para testar quando uma _user storie_ é corretamente implementada (WELLS, 2009). 
+Neste projeto adotamos os testes de aceitação para guiar algumas funcionalidades do desenvolvimento, essa metodologia de desenvolvimento guiado por comportamento também chamada de BDD foi uma das exigências do projeto.
 * **Teste de Integração Continua**
 
 
 ### Referências
 PRESSMAN, Roger S. Engenharia de Software: uma abordagem profissional. 7. ed. São Paulo: Pearson Makron Books, 2011.
+
 WELLS, Don. Acceptance Tests. 2009 disponível http://www.extremeprogramming.org/rules/functionaltests.html. Acesso em 29 de janeiro de 2019. 
