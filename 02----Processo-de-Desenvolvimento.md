@@ -19,9 +19,10 @@ Os testes adotados nesse projeto foram:
          ![fonte: IEEE Standard for Software Unit Testing](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/dataflows-unit-test.png)
 
     _**Figura 1: Major Dataflows of the Software Unit Testing Phases**_
-* **BDD** - 
+* **Teste de aceitação** - (WELLS, 2009)
 * **Teste de Integração Continua**
 
 
 ### Referências
 PRESSMAN, Roger S. Engenharia de Software: uma abordagem profissional. 7. ed. São Paulo: Pearson Makron Books, 2011.
+WELLS, Don. Acceptance Tests. 2009 disponível http://www.extremeprogramming.org/rules/functionaltests.html. Acesso em 29 de janeiro de 2019. 
