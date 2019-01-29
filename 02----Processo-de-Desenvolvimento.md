@@ -18,7 +18,7 @@ Os testes adotados nesse projeto foram:
 
          ![fonte: IEEE Standard for Software Unit Testing](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/dataflows-unit-test.png)[Fonte: IEEE Std 1008-1987]
 
-    _**Figura 1: Major Dataflows of the Software Unit Testing Phases**_
+**Figura 1: _Major Dataflows of the Software Unit Testing Phase_**
 
 * **Teste de aceitação** - Testes de aceitação são criados a partir de _user stories_ selecionadas durante a reunião do plano da iteração, o cliente especifica cenários para testar quando uma _user storie_ é corretamente implementada (WELLS, 2009).
 Neste projeto adotamos os testes de aceitação para guiar algumas funcionalidades do desenvolvimento, essa metodologia de desenvolvimento guiado por comportamento também chamada de BDD ( Behavior-Driven-Development) foi uma das exigências do projeto.
