@@ -16,11 +16,13 @@ Os testes adotados nesse projeto foram:
     terminação e avaliando o esforço de teste da unidade.
     Veja o fluxo de dados dos testes unitários na __figura 1__.
 
-         ![fonte: IEEE Standard for Software Unit Testing](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/dataflows-unit-test.png)
+         ![fonte: IEEE Standard for Software Unit Testing](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/dataflows-unit-test.png)[Fonte: IEEE Std 1008-1987]
 
     _**Figura 1: Major Dataflows of the Software Unit Testing Phases**_
-* **Teste de aceitação** - Testes de aceitação são criados a partir de _user stories_ selecionadas durante a reunião do plano da iteração, o cliente especifica cenários para testar quando uma _user storie_ é corretamente implementada (WELLS, 2009). 
+
+* **Teste de aceitação** - Testes de aceitação são criados a partir de _user stories_ selecionadas durante a reunião do plano da iteração, o cliente especifica cenários para testar quando uma _user storie_ é corretamente implementada (WELLS, 2009).
 Neste projeto adotamos os testes de aceitação para guiar algumas funcionalidades do desenvolvimento, essa metodologia de desenvolvimento guiado por comportamento também chamada de BDD foi uma das exigências do projeto.
+
 * **Teste de Integração Continua**
 
 
