@@ -33,7 +33,9 @@ Neste projeto adotamos os testes de aceitação para guiar algumas funcionalidad
 
     _**Figura 2: Melhores Práticas BDD**_
 
-* **Teste de Integração Continua** - Integração continua é uma prática de desenvolvimento de software onde os membros de um time integram seu trabalho frequentemente, cada integração é feita por um _build_ automatizado para detectar erros de integração o mais rápido possível. (FOWLER, 2006)
+* **Teste de Integração Continua** - Integração continua é uma prática de desenvolvimento de software onde os membros de um time integram seu trabalho frequentemente, cada integração é feita por um _build_ automatizado para detectar erros de integração o mais rápido possível (FOWLER, 2006).
+
+    Para auxiliar a equipe neste processo resolvemos integrar o repositório do projeto com a ferramenta _**Travis CI**_, sempre que alguém da equipe faz alguma modificação no repositório, o Travis CI clona o repositório e cria um novo ambiente virtual, então realiza uma série de tarefas para construir e testar o código. Se uma ou mais destas tarefas falhar, o _**build**_ é considerado quebrado. Caso contrário o _**build**_ passa e o _**deploy**_ é realizado automaticamente no _**heroku**_.
 
 
 ### Referências
