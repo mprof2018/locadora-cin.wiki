@@ -25,10 +25,15 @@ Neste projeto adotamos os testes de aceitação para guiar algumas funcionalidad
 
     Para a concepção dos testes de comportamento a equipe adotou a ferramenta __behave__ que consiste na criação de cenários adotando o estilo de representação __Given-When-Then__, como pode ser visto na __figura 2__.
 
+![Estilo BDD](https://github.com/mprof2018/locadora-cin/blob/master/diagramas/bdd-best-practices.png)[Fonte: GHAHRAI, 2018]
+
+    _**Figura 1: Melhores Práticas BDD**_
+
 * **Teste de Integração Continua**
 
 
 ### Referências
 PRESSMAN, Roger S. Engenharia de Software: uma abordagem profissional. 7. ed. São Paulo: Pearson Makron Books, 2011.
 
-WELLS, Don. Acceptance Tests. 2009 disponível http://www.extremeprogramming.org/rules/functionaltests.html. Acesso em 29 de janeiro de 2019. 
+WELLS, Don. Acceptance Tests. 2009. disponível http://www.extremeprogramming.org/rules/functionaltests.html. Acesso em 29 de janeiro de 2019. 
+GHAHRAI, Amir. BDD Guidelines and Best Practices. 2018. disponível https://www.testingexcellence.com/bdd-guidelines-best-practices/. Acesso em 29 de janeiro de 2019. 
