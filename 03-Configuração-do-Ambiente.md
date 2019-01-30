@@ -12,7 +12,7 @@ Adotamos a linguagem _**python3.6**_ em conjunto com o _framework_ **_django-2.1
 O _Django_ é um framework web de alto nível que provê desenvolvimento rápido e limpo com design pragmático, além disso as camadas de código são bem definidas, permitindo uma separação em abstração de dados, desenvolvimento de regras a renderização do conteúdo, além de acoplamento de testes, segmentação de configurações e inclusão de várias bibliotecas disponíveis e necessárias para o andamento do projeto.
 
 Em conjunto com o _Django_ outras ferramentas foram utilizadas:
-* Postegresql
-* Behave
-* Selenium
+* Postegresql - Banco de Dados
+* Behave - Implementação de testes de comportamento
+* Selenium - Integração dos testes de comportamento com a execução no navegador
 
