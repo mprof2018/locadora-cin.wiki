@@ -15,5 +15,5 @@ Em conjunto com o _Django_ outras ferramentas foram utilizadas:
 * Postegresql - Banco de Dados (https://www.postgresql.org/)
 * Behave - Implementação de testes de comportamento (https://behave.readthedocs.io/en/latest/)
 * Selenium - Integração dos testes de comportamento com a execução no navegador (https://www.seleniumhq.org/)
-* Bootstrap4 - Biblioteca para customização de templates HTML(https://getbootstrap.com/docs/4.0/getting-started/introduction/)
+* Bootstrap4 - Biblioteca para customização de templates HTML (https://getbootstrap.com/docs/4.0/getting-started/introduction/)
 
