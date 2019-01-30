@@ -10,3 +10,9 @@ Em ambientes **linux** baseados no **debian** é possível fazer a instalação 
 Adotamos a linguagem _**python3.6**_ em conjunto com o _framework_ **_django-2.1_**, as informações referentes a instalação e documentação podem ser encontradas no site oficial https://www.djangoproject.com/.
 
 O _Django_ é um framework web de alto nível que provê desenvolvimento rápido e limpo com design pragmático, além disso as camadas de código são bem definidas, permitindo uma separação em abstração de dados, desenvolvimento de regras a renderização do conteúdo, além de acoplamento de testes, segmentação de configurações e inclusão de várias bibliotecas disponíveis e necessárias para o andamento do projeto.
+
+Em conjunto com o _Django_ outras ferramentas foram utilizadas:
+* Postegresql
+* Behave
+* Selenium
+
