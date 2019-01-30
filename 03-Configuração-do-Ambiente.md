@@ -1,7 +1,15 @@
 Para a construção deste produto a equipe precisou utilizar recursos técnicos que variam desde ferramentas para a construção de testes até _frameworks_ para codificação do sistema, os recursos adotados estão descritos a seguir.
 
-**Controle de Versão**
+## Controle de Versão
 Foi utilizado o sistema livre e aberto de controle de versão __git__, o sistema de controle de versão serve para manter o histórico de modificações dentro do projeto, de forma que seja possível recuperar versões especificas do mesmo.
 
 Em ambientes **linux** baseados no **debian** é possível fazer a instalação através dos repositórios do próprio sistema, no **ubuntu** basta utilizar o comando _**sudo apt-get install git**_. Em relação aos ambientes **windows** o utilitário pode ser encontrado neste link https://github.com/git-for-windows/git/releases/tag/v2.20.1.windows.1.
+
+## Linguagem e ferramentas de apoio
+
+No desenvolvimento deste produto resolvemos adotar a linguagem _**python3.6**_ em conjunto com o _framework_ **_django-2.1_**, as informações referentes a instalação e documentação podem ser encontradas no site oficial https://www.djangoproject.com/.
+
+O _Django_ é um framework web de alto nível que provê desenvolvimento rápido e limpo com design pragmático,
+
+
 
