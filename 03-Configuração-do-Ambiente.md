@@ -7,13 +7,17 @@ Em ambientes **linux** baseados no **debian** é possível fazer a instalação 
 
 ## Linguagem e ferramentas de apoio
 
-Adotamos a linguagem _**python3.6**_ em conjunto com o _framework_ **_django-2.1_**, as informações referentes a instalação e documentação podem ser encontradas no site oficial https://www.djangoproject.com/.
+Adotamos a linguagem _**python3.5+**_ em conjunto com o _framework_ **_django-2.1_**, as informações referentes a instalação e documentação podem ser encontradas no site oficial https://www.djangoproject.com/.
 
 O _Django_ é um framework web de alto nível que provê desenvolvimento rápido e limpo com design pragmático, além disso as camadas de código são bem definidas, permitindo uma separação em abstração de dados, desenvolvimento de regras a renderização do conteúdo, além de acoplamento de testes, segmentação de configurações e inclusão de várias bibliotecas disponíveis e necessárias para o andamento do projeto.
 
 Em conjunto com o _Django_ outras ferramentas foram utilizadas:
-* Postgresql - Banco de Dados (https://www.postgresql.org/)
+* Postgresql - Banco de dados (https://www.postgresql.org/)
 * Behave - Implementação de testes de comportamento (https://behave.readthedocs.io/en/latest/)
 * Selenium - Integração dos testes de comportamento com a execução no navegador (https://www.seleniumhq.org/)
 * Bootstrap4 - Biblioteca para customização de templates HTML (https://getbootstrap.com/docs/4.0/getting-started/introduction/)
+* Pytest - Testes de unitários (https://docs.pytest.org/en/latest/)
+* Coveralls - Teste de cobertura (https://coveralls.io/)
+* Tox - Teste de retrocompatibilidade (https://tox.readthedocs.io/en/latest/)
+* Travis CI - Teste de integração contínua (https://travis-ci.org/)
 
