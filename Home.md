@@ -18,6 +18,3 @@ Por realizar todos os procedimentos administrativos de forma manual, a locadora 
 * Entre outros; 
 
 Um problema identificado que merece ser destacado e tratado à parte com ênfase, foi a redução no volume de locações em razão, entre outros, ao fato de muitos clientes terem migrados do sistema tradicional de locação de filmes, no qual o cliente se dirige fisicamente até o estabelecimento, para os sistemas online, onde empresas disponibilizam seu catálogo de filmes na web.  
-
-
-Acesso o sistema em produção [https://locadora-cin.herokuapp.com/](https://locadora-cin.herokuapp.com/)
