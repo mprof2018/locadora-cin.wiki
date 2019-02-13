@@ -2,3 +2,4 @@ Para demonstrar a visão de análise do projeto a nossa equipe elaborou os diagr
 
 1. [UC - Locação](https://raw.githubusercontent.com/mprof2018/locadora-cin/master/diagramas/Caso-de-Uso-da-Locacao.pdf)
 2. [UC - Devolução](https://raw.githubusercontent.com/mprof2018/locadora-cin/master/diagramas/Caso-de-Uso-da-Devolucao.pdf)
+3. [UC - Reserva](https://raw.githubusercontent.com/mprof2018/locadora-cin/master/diagramas/Caso-de-Uso-da-Reserva.pdf)
