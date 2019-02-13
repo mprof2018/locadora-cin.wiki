@@ -8,6 +8,6 @@ Para demonstrar a visão de análise do projeto a nossa equipe elaborou os diagr
 
 ### Visão Lógica
 
-Com relação a composição dos modelos da aplicação que mostra uma visão lógica dos dados, utilizamos a ferramenta [Graph models](https://django-extensions.readthedocs.io/en/latest/graph_models.html) para gerar o diagrama abaixo.
+Com relação a composição dos **models**, camada responsável pelo mapeamento e persistência dos dados da aplicação, utilizamos a ferramenta [Graph models](https://django-extensions.readthedocs.io/en/latest/graph_models.html) para gerar o diagrama, como visto na imagem a seguir.
 
 [![Diagrama Lógico](https://raw.githubusercontent.com/mprof2018/locadora-cin/master/diagramas/diagrama-locadora.png)](https://raw.githubusercontent.com/mprof2018/locadora-cin/master/diagramas/diagrama-locadora.png)
