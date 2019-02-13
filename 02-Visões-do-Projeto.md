@@ -15,3 +15,11 @@ Com relação a composição dos **models**, camada responsável pelo mapeamento
 ### Visão de Implantação
 
 De acordo com a literatura a visão de implantação define os aspectos físicos relacionados a implantação de um sistema, no contexto deste trabalho iremos apresentar o fluxo envolvido no processo de implantação de uma release.
+
+![Visão de Implantação](https://raw.githubusercontent.com/mprof2018/locadora-cin/master/diagramas/visao-implantacao.png)
+
+O fluxo de implantação é:
+1. O Programador submete o código da release ao repositório;
+2. O repositório está relacionado com a ferramenta de integração continua Travis-CI;
+3. Se o código passar pelo teste o heroku percebe que há alterações no repositório e faz o deploy automático;
+4. O Sistema fica disponível ao cliente.
