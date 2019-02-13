@@ -13,3 +13,5 @@ Com relação a composição dos **models**, camada responsável pelo mapeamento
 [![Diagrama Lógico](https://raw.githubusercontent.com/mprof2018/locadora-cin/master/diagramas/diagrama-locadora.png)](https://raw.githubusercontent.com/mprof2018/locadora-cin/master/diagramas/diagrama-locadora.png)
 
 ### Visão de Implantação
+
+De acordo com a literatura a visão de implantação define os aspectos físicos relacionados a implantação de um sistema, no contexto deste trabalho iremos apresentar o fluxo envolvido no processo de implantação de uma release.
