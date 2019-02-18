@@ -53,10 +53,10 @@ A importância de ter uma estrutura que permita a colaboração entre a equipe c
 
 ### Principais dificuldades 
 
-No desenvolvimento deste projeto elenco principalmente duas dificuldades, que atrapalharam o andamento do projeto:
+Elenco principalmente duas dificuldades, que atrapalharam o andamento do mesmo:
 
 * Continuos Integration e Continuous Delivery: conceitos e configuração da ferramenta Travis CI, que posteriormente ao passar nos testes é implantado no Heroku
-* Testes automatizados (unitários e de integração) 
+* Testes automatizados (unitários e de integração): usando Python e Django. Já havia trabalhado com a linguagem Java e o framework JUnit.
 
 Dificuldades essas superadas com êxito no decorrer do projeto, serviu para um aprendizado solido sobre o tema, nos mostrando um pouco do conceito de DevOps. Que posteriormente levarei para os projetos no meu instituto.
 
