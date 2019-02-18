@@ -42,3 +42,5 @@ Algumas informações são prioritárias de serem adicionadas para o correto fun
 O sistema fará busca a API pública do **IMDB** de forma que os cadastros dos filmes possuam informações fiéis aos dados do orgão, além disso o sistema irá permitir recebimentos no cartão de crédito através da integração com o gateway de pagamento do pagseguro.
 
 Assim o sistema foi concebido para atender aos requisitos elencados pelo cliente e outros que foram observados pela equipe de desenvolvimento do sistema para que o sistema precise de manutenções apenas para a adição de funcionalidades e correção de bugs que possam vir a surgir. 
+
+Um vídeo demonstrativo e promocional está disponível no link a seguir [https://www.youtube.com/watch?v=1Ey-pVHhAtM&feature=youtu.be](https://www.youtube.com/watch?v=1Ey-pVHhAtM&feature=youtu.be)
